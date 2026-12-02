@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.11.27)  28 NOV 2026 16:16
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.11.27)  2 DEC 2026 15:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -374,7 +374,6 @@ Grid set 16 x 16 = 38.39343pt x 49.68562pt
 TextBlockOrigin set to 0pt x 0pt
 )
 TextBlockOrigin set to 0bp x 0bp
-) (config/footer.tex) (config/header.tex) (config/commands.tex
 
 Package fontspec Info: 
 (fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
@@ -408,7 +407,7 @@ ext;"
 (fontspec)             Roman/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-
 text;"
 
-)
+) (config/footer.tex) (config/header.tex) (config/commands.tex)
 (manuscript/variables.tex)
 (C:\Users\jerem\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-xete
 x.def
@@ -519,16 +518,16 @@ Package hyperref Info: Link coloring OFF on input line 8.
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
 * h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(72.26999pt, 650.43001pt, 72.26999pt)
+* v-part:(T,H,B)=(93.95122pt, 628.74878pt, 72.26999pt)
 * \paperwidth=614.295pt
 * \paperheight=794.96999pt
 * \textwidth=433.62001pt
-* \textheight=650.43001pt
+* \textheight=628.74878pt
 * \oddsidemargin=36.13501pt
 * \evensidemargin=36.13501pt
-* \topmargin=-75.88261pt
+* \topmargin=-72.26888pt
 * \headheight=65.04256pt
-* \headsep=10.84006pt
+* \headsep=28.90755pt
 * \topskip=12.0pt
 * \footskip=36.135pt
 * \marginparwidth=44.0pt
@@ -545,38 +544,6 @@ Package hyperref Info: Link coloring OFF on input line 8.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 (manuscript/preliminary_pages/cover-page.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -586,38 +553,6 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 ])
 (manuscript/preliminary_pages/approval-page.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <12> on input line 11.
 LaTeX Font Info:    External font `cmex10' loaded for size
@@ -633,38 +568,6 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 ])
 (manuscript/preliminary_pages/panel-of-examiners.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -674,38 +577,6 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 ])
 (manuscript/preliminary_pages/dedication.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -715,38 +586,6 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 ])
 (manuscript/preliminary_pages/acknowledgments.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -756,38 +595,6 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 ])
 (manuscript/preliminary_pages/abstract.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -796,43 +603,7 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 
 ])
-(manuscript/preliminary_pages/table-of-contents.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- (main.toc)
-\tf@toc=\write4
-\openout4 = `main.toc'.
-
+(manuscript/preliminary_pages/table-of-contents.tex (main.toc
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -841,80 +612,15 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 
 ])
-(manuscript/preliminary_pages/list-of-tables.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+\tf@toc=\write4
+\openout4 = `main.toc'.
 
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
 <use config/images/ccs-logo.pdf>
- [8
-
-
-])
-(manuscript/preliminary_pages/list-of-figures.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(97.56493pt, 625.13507pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=625.13507pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-68.65517pt
-* \headheight=65.04256pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
+ [8])
+(manuscript/preliminary_pages/list-of-tables.tex
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
@@ -923,40 +629,16 @@ File: config/images/ccs-logo.pdf Graphic file (type pdf)
 
 
 ])
+(manuscript/preliminary_pages/list-of-figures.tex
+File: config/images/cspc-logo.pdf Graphic file (type pdf)
+<use config/images/cspc-logo.pdf>
+File: config/images/ccs-logo.pdf Graphic file (type pdf)
+<use config/images/ccs-logo.pdf>
+ [10
+
+
+])
 (manuscript/chapters/chapter_1/chapter-1-main.tex
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: xetex
-* paper: letterpaper
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(108.405pt, 433.62001pt, 72.26999pt)
-* v-part:(T,H,B)=(112.0187pt, 610.68129pt, 72.26999pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=433.62001pt
-* \textheight=610.68129pt
-* \oddsidemargin=36.13501pt
-* \evensidemargin=36.13501pt
-* \topmargin=-61.42882pt
-* \headheight=72.26999pt
-* \headsep=28.90755pt
-* \topskip=12.0pt
-* \footskip=36.135pt
-* \marginparwidth=44.0pt
-* \marginparsep=10.0pt
-* \columnsep=10.0pt
-* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
-
 (manuscript/chapters/chapter_1/sections/01-project-context.tex
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
@@ -1005,32 +687,89 @@ File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
 <use config/images/ccs-logo.pdf>
- [8]
+ [8])
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
 <use config/images/ccs-logo.pdf>
 
-[9])
+[9] (manuscript/chapters/chapter_1/sections/07-notes.tex)
 File: config/images/cspc-logo.pdf Graphic file (type pdf)
 <use config/images/cspc-logo.pdf>
 File: config/images/ccs-logo.pdf Graphic file (type pdf)
 <use config/images/ccs-logo.pdf>
- [10] (manuscript/chapters/chapter_1/sections/07-notes.tex)) (main.aux)
+ [10
+
+])
+(manuscript/chapters/chapter_2/chapter-2-main.tex
+(manuscript/chapters/chapter_2/sections/01-related-literature-and-systems.tex
+(manuscript/chapters/chapter_2/sections/rls_subsections/01-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/02-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/03-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/04-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/05-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/06-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/07-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/08-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/09-rls.tex)
+(manuscript/chapters/chapter_2/sections/rls_subsections/10-rls.tex))
+(manuscript/chapters/chapter_2/sections/02-synthesis-of-the-state-of-the-art.te
+x) (manuscript/chapters/chapter_2/sections/03-gap-bridged-by-the-study.tex)
+File: config/images/cspc-logo.pdf Graphic file (type pdf)
+<use config/images/cspc-logo.pdf>
+File: config/images/ccs-logo.pdf Graphic file (type pdf)
+<use config/images/ccs-logo.pdf>
+
+[11
+
+
+] (manuscript/chapters/chapter_2/sections/04-notes.tex)
+File: config/images/cspc-logo.pdf Graphic file (type pdf)
+<use config/images/cspc-logo.pdf>
+File: config/images/ccs-logo.pdf Graphic file (type pdf)
+<use config/images/ccs-logo.pdf>
+ [12
+
+])
+(manuscript/chapters/chapter_3/chapter-3-main.tex
+(manuscript/chapters/chapter_3/sections/01-methodology.tex)
+(manuscript/chapters/chapter_3/sections/02-research-design.tex)
+(manuscript/chapters/chapter_3/sections/03-respondents-and-sampling-techniques.
+tex) (manuscript/chapters/chapter_3/sections/04-research-instruments.tex)
+(manuscript/chapters/chapter_3/sections/05-hardware-and-software-tools.tex)
+(manuscript/chapters/chapter_3/sections/06-data-gathering-procedures.tex)
+(manuscript/chapters/chapter_3/sections/07-data-analysis-procedures.tex)
+(manuscript/chapters/chapter_3/sections/08-statistical-treatment.tex)
+File: config/images/cspc-logo.pdf Graphic file (type pdf)
+<use config/images/cspc-logo.pdf>
+File: config/images/ccs-logo.pdf Graphic file (type pdf)
+<use config/images/ccs-logo.pdf>
+ [13
+
+
+]
+(manuscript/chapters/chapter_3/sections/09-notes.tex)
+File: config/images/cspc-logo.pdf Graphic file (type pdf)
+<use config/images/cspc-logo.pdf>
+File: config/images/ccs-logo.pdf Graphic file (type pdf)
+<use config/images/ccs-logo.pdf>
+ [14
+
+]) (main.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 2CF111BD867F4E7E3DC8902EDEA841DA;3182.
+(rerunfilecheck)             Checksum: 404D542A0F95A39FADABA22EC50CE018;7916.
  ) 
 Here is how much of TeX's memory you used:
- 12914 strings out of 402429
- 256605 string characters out of 5433152
- 731193 words of memory out of 5000000
- 41991 multiletter control sequences out of 15000+600000
+ 13106 strings out of 402429
+ 268181 string characters out of 5433152
+ 737125 words of memory out of 5000000
+ 42103 multiletter control sequences out of 15000+600000
  631737 words of font info for 69 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 76i,17n,96p,1445b,591s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 76i,17n,96p,1445b,618s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (19 pages).
+Output written on main.pdf (24 pages).

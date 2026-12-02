@@ -20,12 +20,14 @@
 
 \usepackage[
     letterpaper,
-    top=1in,
+    portrait,
+    top=1.3in,
     bottom=1in,
     left=1.5in,
     right=1in,
+    bindingoffset=0in,
     headheight=0.9in,
-    headsep=0.15in,
+    headsep=0.4in,
     footskip=0.5in
 ]{geometry}
 
@@ -34,13 +36,10 @@
 \setlength{\TPHorizModule}{1bp}
 \setlength{\TPVertModule}{1bp}
 \textblockorigin{0bp}{0bp}
-
-
+\setmainfont{Times New Roman}
 
 \hbadness=10000
-
-
-
+\raggedbottom
 % Subsection formatting
 \titleformat{\subsection}{\normalfont\normalsize\bfseries\doublespacing}{\thesubsection.}{0.5em}{}
 
