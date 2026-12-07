@@ -14,10 +14,16 @@
 }
 
 % Preliminary layout
+\makeatletter
 \newcommand{\preliminarylayout}{%
     \clearpage
     \pagestyle{preliminary}%
+    \renewcommand{\normalsize}{%
+        \@setfontsize\normalsize{12pt}{14.5pt}%
+    }%
+    \normalsize
 }
+\makeatother
 
 % Chapter layout
 \newcommand{\chapterlayout}{%
@@ -156,6 +162,106 @@
     \noindent\rule{\linewidth}{0.02in}%
     \par
 }
+
+\newcommand{\TotalPages}{\pageref*{LastPage}}
 %-----------------------------------------------------------
 % END OTHER STYLES
+%-----------------------------------------------------------
+
+%-----------------------------------------------------------
+% START TABLE STYLES
+%-----------------------------------------------------------
+% Reusable manuscript table
+\newlength{\ManuscriptColumnWidth}
+
+\newcolumntype{M}{
+    >{\raggedright\arraybackslash}p{\ManuscriptColumnWidth}
+}
+
+\newcommand{\ManuscriptTable}[6][]{%
+    \begingroup
+    \singlespacing
+
+    \setlength{\LTpre}{0bp}
+    \setlength{\LTpost}{0bp}
+    \setlength{\LTleft}{0bp}
+    \setlength{\LTright}{0bp}
+
+    \setlength{\arrayrulewidth}{0.5bp}
+    \renewcommand{\arraystretch}{1.0}
+
+    \ifstrempty{#1}{%
+        % Automatic equal-width columns
+        \setlength{\ManuscriptColumnWidth}{
+            \dimexpr(
+                \textwidth
+                -\tabcolsep*2*#4
+            )/#4\relax
+        }
+
+        \ifnum#4=2
+            \def\ManuscriptColumns{MM}
+        \else
+            \addtolength{\ManuscriptColumnWidth}{
+                \dimexpr-\arrayrulewidth*(#4-1)/#4\relax
+            }
+            \edef\ManuscriptColumns{
+                *{\number\numexpr#4-1\relax}{M|}M
+            }
+        \fi
+    }{%
+        % Custom column widths and alignment
+        \def\ManuscriptColumns{#1}
+    }
+
+    \expandafter\ManuscriptTableBody
+    \expandafter{\ManuscriptColumns}
+        {#2}{#3}{#4}{#5}{#6}
+
+    \endgroup
+}
+
+\newcommand{\ManuscriptTableBody}[6]{%
+    \begin{longtable}{#1}
+
+        % First page title
+        \multicolumn{#4}{c}{
+            \textbf{Table \thetable: #2}
+        }\label{#3}\\[10bp]
+
+        \hline\hline
+        #5\\
+        \hline
+        \endfirsthead
+
+        % Subsequent page title
+        \multicolumn{#4}{c}{
+            \textbf{Table \thetable: #2}
+        }\\[10bp]
+
+        \hline\hline
+        #5\\
+        \hline
+        \endhead
+
+        % Double bottom border on intermediate pages
+        \hline\hline
+        \endfoot
+
+        % Double bottom border on the final page
+        \hline\hline
+        \endlastfoot
+
+        % Table contents
+        #6
+
+    \end{longtable}
+
+    % Register in List of Tables
+    \addcontentsline{lot}{table}{
+        \protect\numberline{\thetable}#2
+    }
+}
+%-----------------------------------------------------------
+% END TABLE STYLES
 %-----------------------------------------------------------
